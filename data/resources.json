@@ -170,6 +170,19 @@
       ]
     },
     {
+      "name": "nexu-io/openmotion",
+      "url": "https://github.com/nexu-io/openmotion",
+      "description": "Open-source full-stack agentic motion graphics and HTML-to-MP4 video studio with MCP support and 300+ Motion.md guides.",
+      "category": "programmatic-video",
+      "tags": [
+        "video",
+        "motion",
+        "mcp",
+        "local",
+        "oss"
+      ]
+    },
+    {
       "name": "pixel-point/aval",
       "url": "https://github.com/pixel-point/aval",
       "description": "A new open-source format for interactive video on the web, with a built-in state machine, frame-accurate transitions, and packed-alpha transparency.",

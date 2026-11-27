@@ -21,7 +21,7 @@
   <p align="center">
     A curated list of programmatic video frameworks, AI motion/video coding skills, generative video & image studios, speech synthesis, and real-time AI avatars.
     <br />
-    <strong>49 curated resources across 4 categories</strong>
+    <strong>50 curated resources across 4 categories</strong>
     <br />
     <a href="https://github.com/aswin402/awesome-code-video/blob/main/docs/ARCHITECTURE.md"><strong>Explore the docs »</strong></a>
     <br />
@@ -50,7 +50,7 @@
     <li>
       <a href="#resources">Resources</a>
       <ul>
-        <li><a href="#programmatic-video">🎬 Programmatic Video & Motion Engines (14)</a></li>
+        <li><a href="#programmatic-video">🎬 Programmatic Video & Motion Engines (15)</a></li>
         <li><a href="#video-motion-skills">🧩 Video & Motion Agent Skills (10)</a></li>
         <li><a href="#ai-video-image">🎨 AI Video & Image Generation (13)</a></li>
         <li><a href="#voice-audio-avatars">🗣️ Voice, Audio & Real-Time Avatars (12)</a></li>
@@ -133,6 +133,7 @@ _Code-first video frameworks, HTML/React-to-MP4 engines, motion editors, and FFm
 - [**ManimCommunity/manim**](https://github.com/ManimCommunity/manim) 🎬 🎞️ 📦 — A community-maintained Python framework for creating mathematical animations.
 - [**motion-canvas/motion-canvas**](https://github.com/motion-canvas/motion-canvas) 🎬 🎞️ 📦 — Visualize Your Ideas With Code.
 - [**nexu-io/html-video**](https://github.com/nexu-io/html-video) 🎬 🏠 📦 — Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. An official project by the Open Design team.
+- [**nexu-io/openmotion**](https://github.com/nexu-io/openmotion) 🎬 🎞️ 🔌 🏠 📦 — Open-source full-stack agentic motion graphics and HTML-to-MP4 video studio with MCP support and 300+ Motion.md guides.
 - [**pixel-point/aval**](https://github.com/pixel-point/aval) 🎬 📦 — A new open-source format for interactive video on the web, with a built-in state machine, frame-accurate transitions, and packed-alpha transparency.
 - [**Remocn/remocn**](https://github.com/Remocn/remocn) 🎬 🎞️ 📦 — Production-ready animations, transitions, backgrounds, and scenes for Remotion.
 - [**remotion-dev/remotion**](https://github.com/remotion-dev/remotion) 🎬 🎞️ 📦 — Make videos programmatically with React.

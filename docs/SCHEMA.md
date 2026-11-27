@@ -45,7 +45,7 @@ This document specifies the structure and validation rules enforced on [`data/re
 
 | Category ID | Emoji | Title | Current Count |
 | :--- | :---: | :--- | ---: |
-| `programmatic-video` | 🎬 | Programmatic Video & Motion Engines | 14 |
+| `programmatic-video` | 🎬 | Programmatic Video & Motion Engines | 15 |
 | `video-motion-skills` | 🧩 | Video & Motion Agent Skills | 10 |
 | `ai-video-image` | 🎨 | AI Video & Image Generation | 13 |
 | `voice-audio-avatars` | 🗣️ | Voice, Audio & Real-Time Avatars | 12 |
