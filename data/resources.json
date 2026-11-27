@@ -54,27 +54,45 @@
   "categories": [
     {
       "id": "programmatic-video",
-      "title": "Programmatic Video & Motion Engines",
+      "title": "Programmatic Video Frameworks",
       "emoji": "🎬",
-      "description": "Code-first video frameworks, HTML/React-to-MP4 engines, motion editors, and FFmpeg."
+      "description": "Code-first React/HTML-to-MP4 video frameworks, agentic video studios, and FFmpeg."
+    },
+    {
+      "id": "motion-math-engines",
+      "title": "Motion Graphics, Math & 3D Video Engines",
+      "emoji": "🎞️",
+      "description": "Mathematical animation, timeline editors, compositors, interactive video formats, and Blender AI."
     },
     {
       "id": "video-motion-skills",
       "title": "Video & Motion Agent Skills",
       "emoji": "🧩",
-      "description": "Installable AI coding agent skills for Remotion, GSAP, FFmpeg, Manim, and animated promos."
+      "description": "Installable agent skills for Remotion, GSAP, FFmpeg, Lottie motion choreography, and animated promos."
     },
     {
-      "id": "ai-video-image",
-      "title": "AI Video & Image Generation",
+      "id": "ai-video-studios",
+      "title": "AI Video & Avatar Studios",
+      "emoji": "🎥",
+      "description": "Open-source and cloud AI video generators, presenter studios, and code-made film showcases."
+    },
+    {
+      "id": "ai-image-gen",
+      "title": "AI Image Generation",
       "emoji": "🎨",
-      "description": "Open-source and hosted AI video, avatar studio, and image generation platforms."
+      "description": "Diffusion web studios, ControlNet sketch tools, and prompt galleries for image creation."
     },
     {
-      "id": "voice-audio-avatars",
-      "title": "Voice, Audio & Real-Time Avatars",
+      "id": "speech-audio-synthesis",
+      "title": "Speech Synthesis (TTS), STT & Audio",
       "emoji": "🗣️",
-      "description": "TTS, offline speech-to-text, audio generation, and interactive real-time AI avatars."
+      "description": "Open-source TTS, offline voice dictation, Whisper transcription, music generation, and voice agents."
+    },
+    {
+      "id": "realtime-ai-avatars",
+      "title": "Real-Time Conversational Avatars & SDKs",
+      "emoji": "🧑",
+      "description": "Streaming digital human APIs, bot avatar specs, and real-time audio/video calling SDKs."
     }
   ],
   "built_with": [
@@ -137,28 +155,6 @@
       ]
     },
     {
-      "name": "ManimCommunity/manim",
-      "url": "https://github.com/ManimCommunity/manim",
-      "description": "A community-maintained Python framework for creating mathematical animations.",
-      "category": "programmatic-video",
-      "tags": [
-        "oss",
-        "video",
-        "motion"
-      ]
-    },
-    {
-      "name": "motion-canvas/motion-canvas",
-      "url": "https://github.com/motion-canvas/motion-canvas",
-      "description": "Visualize Your Ideas With Code.",
-      "category": "programmatic-video",
-      "tags": [
-        "oss",
-        "video",
-        "motion"
-      ]
-    },
-    {
       "name": "nexu-io/html-video",
       "url": "https://github.com/nexu-io/html-video",
       "description": "Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. An official project by the Open Design team.",
@@ -180,16 +176,6 @@
         "mcp",
         "local",
         "oss"
-      ]
-    },
-    {
-      "name": "pixel-point/aval",
-      "url": "https://github.com/pixel-point/aval",
-      "description": "A new open-source format for interactive video on the web, with a built-in state machine, frame-accurate transitions, and packed-alpha transparency.",
-      "category": "programmatic-video",
-      "tags": [
-        "oss",
-        "video"
       ]
     },
     {
@@ -215,17 +201,6 @@
       ]
     },
     {
-      "name": "rive-app/rive-wasm",
-      "url": "https://github.com/rive-app/rive-wasm",
-      "description": "Web runtime (JS/WASM) for Rive, the agent-native 2D and 3D engine for games, apps, and interactive UI.",
-      "category": "programmatic-video",
-      "tags": [
-        "oss",
-        "video",
-        "motion"
-      ]
-    },
-    {
       "name": "sarpstar/cinecode",
       "url": "https://github.com/sarpstar/cinecode",
       "description": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
@@ -236,10 +211,53 @@
       ]
     },
     {
+      "name": "ManimCommunity/manim",
+      "url": "https://github.com/ManimCommunity/manim",
+      "description": "A community-maintained Python framework for creating mathematical animations.",
+      "category": "motion-math-engines",
+      "tags": [
+        "oss",
+        "video",
+        "motion"
+      ]
+    },
+    {
+      "name": "motion-canvas/motion-canvas",
+      "url": "https://github.com/motion-canvas/motion-canvas",
+      "description": "Visualize Your Ideas With Code.",
+      "category": "motion-math-engines",
+      "tags": [
+        "oss",
+        "video",
+        "motion"
+      ]
+    },
+    {
+      "name": "pixel-point/aval",
+      "url": "https://github.com/pixel-point/aval",
+      "description": "A new open-source format for interactive video on the web, with a built-in state machine, frame-accurate transitions, and packed-alpha transparency.",
+      "category": "motion-math-engines",
+      "tags": [
+        "oss",
+        "video"
+      ]
+    },
+    {
+      "name": "rive-app/rive-wasm",
+      "url": "https://github.com/rive-app/rive-wasm",
+      "description": "Web runtime (JS/WASM) for Rive, the agent-native 2D and 3D engine for games, apps, and interactive UI.",
+      "category": "motion-math-engines",
+      "tags": [
+        "oss",
+        "video",
+        "motion"
+      ]
+    },
+    {
       "name": "scenario-labs/blender-plugin",
       "url": "https://github.com/scenario-labs/blender-plugin",
       "description": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.",
-      "category": "programmatic-video",
+      "category": "motion-math-engines",
       "tags": [
         "oss",
         "video",
@@ -251,7 +269,7 @@
       "name": "storytold/effectcraft",
       "url": "https://github.com/storytold/effectcraft",
       "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust.",
-      "category": "programmatic-video",
+      "category": "motion-math-engines",
       "tags": [
         "oss",
         "video",
@@ -263,7 +281,7 @@
       "name": "theatre-js/theatre",
       "url": "https://github.com/theatre-js/theatre",
       "description": "Motion design editor for the web.",
-      "category": "programmatic-video",
+      "category": "motion-math-engines",
       "tags": [
         "oss",
         "video",
@@ -384,7 +402,7 @@
       "name": "D-ID",
       "url": "https://www.d-id.com/",
       "description": "AI talking avatar and video generation API and studio.",
-      "category": "ai-video-image",
+      "category": "ai-video-studios",
       "tags": [
         "video"
       ]
@@ -393,7 +411,7 @@
       "name": "deepbeepmeep/Wan2GP",
       "url": "https://github.com/deepbeepmeep/Wan2GP",
       "description": "A fast AI Video Generator for the GPU Poor. Supports Wan 2.1/2.2, LTX-2, Qwen Image, Hunyuan Video, LTX Video and Flux.",
-      "category": "ai-video-image",
+      "category": "ai-video-studios",
       "tags": [
         "oss",
         "image",
@@ -401,19 +419,10 @@
       ]
     },
     {
-      "name": "DreamStudio",
-      "url": "https://dreamstudio.stability.ai/creations",
-      "description": "Official Stability AI web studio for Stable Diffusion image generation.",
-      "category": "ai-video-image",
-      "tags": [
-        "image"
-      ]
-    },
-    {
       "name": "FlexClip",
       "url": "https://www.flexclip.com/create/app-promo-video.html",
       "description": "Online video maker with templates for app promos and product demos.",
-      "category": "ai-video-image",
+      "category": "ai-video-studios",
       "tags": [
         "video"
       ]
@@ -422,7 +431,7 @@
       "name": "Flova AI",
       "url": "https://www.flova.ai/en/",
       "description": "AI animation and video generation platform for creators and filmmakers.",
-      "category": "ai-video-image",
+      "category": "ai-video-studios",
       "tags": [
         "video",
         "motion"
@@ -432,52 +441,16 @@
       "name": "HeyGen Video Agent",
       "url": "https://app.heygen.com/video-agent",
       "description": "AI avatar and video generation platform for scripts and product demos.",
-      "category": "ai-video-image",
+      "category": "ai-video-studios",
       "tags": [
         "video"
-      ]
-    },
-    {
-      "name": "Lexica",
-      "url": "https://lexica.art/",
-      "description": "Stable Diffusion image search engine and prompt inspiration gallery.",
-      "category": "ai-video-image",
-      "tags": [
-        "image"
-      ]
-    },
-    {
-      "name": "Mage.space",
-      "url": "https://www.mage.space/explore",
-      "description": "Community platform for generating and exploring AI images and videos.",
-      "category": "ai-video-image",
-      "tags": [
-        "image"
-      ]
-    },
-    {
-      "name": "Perchance AI Image Generator",
-      "url": "https://perchance.org/ai-text-to-image-generator",
-      "description": "Free, unlimited browser text-to-image generator with no sign-up.",
-      "category": "ai-video-image",
-      "tags": [
-        "image"
-      ]
-    },
-    {
-      "name": "Scribble Diffusion",
-      "url": "https://scribblediffusion.com/",
-      "description": "Turn rough sketches into refined AI-generated images using ControlNet.",
-      "category": "ai-video-image",
-      "tags": [
-        "image"
       ]
     },
     {
       "name": "Synthesia",
       "url": "https://www.synthesia.io/pricing",
       "description": "Enterprise AI video creation platform with realistic virtual presenters.",
-      "category": "ai-video-image",
+      "category": "ai-video-studios",
       "tags": [
         "video"
       ]
@@ -486,7 +459,7 @@
       "name": "VEED AI Avatars",
       "url": "https://www.veed.io/ai/avatars",
       "description": "Create branded AI avatar presenter videos in the browser.",
-      "category": "ai-video-image",
+      "category": "ai-video-studios",
       "tags": [
         "video"
       ]
@@ -495,17 +468,62 @@
       "name": "yihui-dev/awesome-opus5-5-videos",
       "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
       "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
-      "category": "ai-video-image",
+      "category": "ai-video-studios",
       "tags": [
         "oss",
         "video"
       ]
     },
     {
+      "name": "DreamStudio",
+      "url": "https://dreamstudio.stability.ai/creations",
+      "description": "Official Stability AI web studio for Stable Diffusion image generation.",
+      "category": "ai-image-gen",
+      "tags": [
+        "image"
+      ]
+    },
+    {
+      "name": "Lexica",
+      "url": "https://lexica.art/",
+      "description": "Stable Diffusion image search engine and prompt inspiration gallery.",
+      "category": "ai-image-gen",
+      "tags": [
+        "image"
+      ]
+    },
+    {
+      "name": "Mage.space",
+      "url": "https://www.mage.space/explore",
+      "description": "Community platform for generating and exploring AI images and videos.",
+      "category": "ai-image-gen",
+      "tags": [
+        "image"
+      ]
+    },
+    {
+      "name": "Perchance AI Image Generator",
+      "url": "https://perchance.org/ai-text-to-image-generator",
+      "description": "Free, unlimited browser text-to-image generator with no sign-up.",
+      "category": "ai-image-gen",
+      "tags": [
+        "image"
+      ]
+    },
+    {
+      "name": "Scribble Diffusion",
+      "url": "https://scribblediffusion.com/",
+      "description": "Turn rough sketches into refined AI-generated images using ControlNet.",
+      "category": "ai-image-gen",
+      "tags": [
+        "image"
+      ]
+    },
+    {
       "name": "cjpais/Handy",
       "url": "https://github.com/cjpais/Handy",
       "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
-      "category": "voice-audio-avatars",
+      "category": "speech-audio-synthesis",
       "tags": [
         "oss",
         "voice",
@@ -513,29 +531,10 @@
       ]
     },
     {
-      "name": "DominikScholz/open-bot-avatar",
-      "url": "https://github.com/DominikScholz/open-bot-avatar",
-      "description": "A JSON spec and renderer for interactive agent avatars.",
-      "category": "voice-audio-avatars",
-      "tags": [
-        "oss",
-        "avatar"
-      ]
-    },
-    {
-      "name": "Duix",
-      "url": "https://www.duix.com/",
-      "description": "Conversational AI platform with real-time synchronized face and voice.",
-      "category": "voice-audio-avatars",
-      "tags": [
-        "avatar"
-      ]
-    },
-    {
       "name": "facebookresearch/audiocraft",
       "url": "https://github.com/facebookresearch/audiocraft",
       "description": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.",
-      "category": "voice-audio-avatars",
+      "category": "speech-audio-synthesis",
       "tags": [
         "oss",
         "voice"
@@ -545,7 +544,7 @@
       "name": "fishaudio/fish-speech",
       "url": "https://github.com/fishaudio/fish-speech",
       "description": "SOTA Open Source TTS.",
-      "category": "voice-audio-avatars",
+      "category": "speech-audio-synthesis",
       "tags": [
         "oss",
         "voice"
@@ -555,45 +554,27 @@
       "name": "librosa/librosa",
       "url": "https://github.com/librosa/librosa",
       "description": "Python library for audio and music analysis.",
-      "category": "voice-audio-avatars",
+      "category": "speech-audio-synthesis",
       "tags": [
         "oss",
         "voice"
-      ]
-    },
-    {
-      "name": "LiveAvatar",
-      "url": "https://www.liveavatar.com/",
-      "description": "Lifelike real-time streaming avatar API for conversational AI agents.",
-      "category": "voice-audio-avatars",
-      "tags": [
-        "avatar"
       ]
     },
     {
       "name": "m-bain/whisperX",
       "url": "https://github.com/m-bain/whisperX",
       "description": "WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization).",
-      "category": "voice-audio-avatars",
+      "category": "speech-audio-synthesis",
       "tags": [
         "oss",
         "voice"
       ]
     },
     {
-      "name": "Tavus",
-      "url": "https://www.tavus.io/",
-      "description": "Conversational real-time AI video and digital human replica platform.",
-      "category": "voice-audio-avatars",
-      "tags": [
-        "avatar"
-      ]
-    },
-    {
       "name": "tornikegomareli/Talkify",
       "url": "https://github.com/tornikegomareli/Talkify",
       "description": "Lightning-fast, free, local first voice dictation for macOS with on-device transcription.",
-      "category": "voice-audio-avatars",
+      "category": "speech-audio-synthesis",
       "tags": [
         "oss",
         "voice",
@@ -601,21 +582,58 @@
       ]
     },
     {
-      "name": "ZEGOCLOUD Video Call SDK",
-      "url": "https://www.zegocloud.com/product/video-call",
-      "description": "Real-time audio/video calling SDK and API for web, mobile, and AI agents.",
-      "category": "voice-audio-avatars",
+      "name": "ZenVoice AI",
+      "url": "https://voice.zenxai.io/",
+      "description": "Autonomous AI voice agents for customer calls and business workflows.",
+      "category": "speech-audio-synthesis",
+      "tags": [
+        "voice"
+      ]
+    },
+    {
+      "name": "DominikScholz/open-bot-avatar",
+      "url": "https://github.com/DominikScholz/open-bot-avatar",
+      "description": "A JSON spec and renderer for interactive agent avatars.",
+      "category": "realtime-ai-avatars",
+      "tags": [
+        "oss",
+        "avatar"
+      ]
+    },
+    {
+      "name": "Duix",
+      "url": "https://www.duix.com/",
+      "description": "Conversational AI platform with real-time synchronized face and voice.",
+      "category": "realtime-ai-avatars",
       "tags": [
         "avatar"
       ]
     },
     {
-      "name": "ZenVoice AI",
-      "url": "https://voice.zenxai.io/",
-      "description": "Autonomous AI voice agents for customer calls and business workflows.",
-      "category": "voice-audio-avatars",
+      "name": "LiveAvatar",
+      "url": "https://www.liveavatar.com/",
+      "description": "Lifelike real-time streaming avatar API for conversational AI agents.",
+      "category": "realtime-ai-avatars",
       "tags": [
-        "voice"
+        "avatar"
+      ]
+    },
+    {
+      "name": "Tavus",
+      "url": "https://www.tavus.io/",
+      "description": "Conversational real-time AI video and digital human replica platform.",
+      "category": "realtime-ai-avatars",
+      "tags": [
+        "avatar"
+      ]
+    },
+    {
+      "name": "ZEGOCLOUD Video Call SDK",
+      "url": "https://www.zegocloud.com/product/video-call",
+      "description": "Real-time audio/video calling SDK and API for web, mobile, and AI agents.",
+      "category": "realtime-ai-avatars",
+      "tags": [
+        "avatar"
       ]
     }
   ]

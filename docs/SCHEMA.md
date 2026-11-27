@@ -45,10 +45,13 @@ This document specifies the structure and validation rules enforced on [`data/re
 
 | Category ID | Emoji | Title | Current Count |
 | :--- | :---: | :--- | ---: |
-| `programmatic-video` | 🎬 | Programmatic Video & Motion Engines | 15 |
+| `programmatic-video` | 🎬 | Programmatic Video Frameworks | 8 |
+| `motion-math-engines` | 🎞️ | Motion Graphics, Math & 3D Video Engines | 7 |
 | `video-motion-skills` | 🧩 | Video & Motion Agent Skills | 10 |
-| `ai-video-image` | 🎨 | AI Video & Image Generation | 13 |
-| `voice-audio-avatars` | 🗣️ | Voice, Audio & Real-Time Avatars | 12 |
+| `ai-video-studios` | 🎥 | AI Video & Avatar Studios | 8 |
+| `ai-image-gen` | 🎨 | AI Image Generation | 5 |
+| `speech-audio-synthesis` | 🗣️ | Speech Synthesis (TTS), STT & Audio | 7 |
+| `realtime-ai-avatars` | 🧑 | Real-Time Conversational Avatars & SDKs | 5 |
 
 ## Allowed Tags (`legend`)
 

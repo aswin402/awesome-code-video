@@ -21,7 +21,7 @@
   <p align="center">
     A curated list of programmatic video frameworks, AI motion/video coding skills, generative video & image studios, speech synthesis, and real-time AI avatars.
     <br />
-    <strong>50 curated resources across 4 categories</strong>
+    <strong>50 curated resources across 7 categories</strong>
     <br />
     <a href="https://github.com/aswin402/awesome-code-video/blob/main/docs/ARCHITECTURE.md"><strong>Explore the docs »</strong></a>
     <br />
@@ -50,10 +50,13 @@
     <li>
       <a href="#resources">Resources</a>
       <ul>
-        <li><a href="#programmatic-video">🎬 Programmatic Video & Motion Engines (15)</a></li>
+        <li><a href="#programmatic-video">🎬 Programmatic Video Frameworks (8)</a></li>
+        <li><a href="#motion-math-engines">🎞️ Motion Graphics, Math & 3D Video Engines (7)</a></li>
         <li><a href="#video-motion-skills">🧩 Video & Motion Agent Skills (10)</a></li>
-        <li><a href="#ai-video-image">🎨 AI Video & Image Generation (13)</a></li>
-        <li><a href="#voice-audio-avatars">🗣️ Voice, Audio & Real-Time Avatars (12)</a></li>
+        <li><a href="#ai-video-studios">🎥 AI Video & Avatar Studios (8)</a></li>
+        <li><a href="#ai-image-gen">🎨 AI Image Generation (5)</a></li>
+        <li><a href="#speech-audio-synthesis">🗣️ Speech Synthesis (TTS), STT & Audio (7)</a></li>
+        <li><a href="#realtime-ai-avatars">🧑 Real-Time Conversational Avatars & SDKs (5)</a></li>
       </ul>
     </li>
     <li>
@@ -123,22 +126,30 @@ Inline badges communicate stack, capabilities, and scope at a glance:
 ## Resources
 
 <a id="programmatic-video"></a>
-### 🎬 Programmatic Video & Motion Engines
+### 🎬 Programmatic Video Frameworks
 
-_Code-first video frameworks, HTML/React-to-MP4 engines, motion editors, and FFmpeg._
+_Code-first React/HTML-to-MP4 video frameworks, agentic video studios, and FFmpeg._
 
 - [**calesthio/OpenMontage**](https://github.com/calesthio/OpenMontage) 🎬 📦 — World's first open-source, agentic video production system. 12 pipelines, 52 tools, 500+ agent skills. Turn your AI coding assistant into a full video production studio.
 - [**FFmpeg/FFmpeg**](https://github.com/FFmpeg/FFmpeg) 🎬 🏠 📦 — Mirror of https://git.ffmpeg.org/ffmpeg.git.
 - [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) 🎬 📦 — AI video you can actually edit. HyperFrames is a free, open-source AI video editor. Describe any video and get a real project you can change down to the frame.
-- [**ManimCommunity/manim**](https://github.com/ManimCommunity/manim) 🎬 🎞️ 📦 — A community-maintained Python framework for creating mathematical animations.
-- [**motion-canvas/motion-canvas**](https://github.com/motion-canvas/motion-canvas) 🎬 🎞️ 📦 — Visualize Your Ideas With Code.
 - [**nexu-io/html-video**](https://github.com/nexu-io/html-video) 🎬 🏠 📦 — Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. An official project by the Open Design team.
 - [**nexu-io/openmotion**](https://github.com/nexu-io/openmotion) 🎬 🎞️ 🔌 🏠 📦 — Open-source full-stack agentic motion graphics and HTML-to-MP4 video studio with MCP support and 300+ Motion.md guides.
-- [**pixel-point/aval**](https://github.com/pixel-point/aval) 🎬 📦 — A new open-source format for interactive video on the web, with a built-in state machine, frame-accurate transitions, and packed-alpha transparency.
 - [**Remocn/remocn**](https://github.com/Remocn/remocn) 🎬 🎞️ 📦 — Production-ready animations, transitions, backgrounds, and scenes for Remotion.
 - [**remotion-dev/remotion**](https://github.com/remotion-dev/remotion) 🎬 🎞️ 📦 — Make videos programmatically with React.
-- [**rive-app/rive-wasm**](https://github.com/rive-app/rive-wasm) 🎬 🎞️ 📦 — Web runtime (JS/WASM) for Rive, the agent-native 2D and 3D engine for games, apps, and interactive UI.
 - [**sarpstar/cinecode**](https://github.com/sarpstar/cinecode) 🎬 📦 — Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<a id="motion-math-engines"></a>
+### 🎞️ Motion Graphics, Math & 3D Video Engines
+
+_Mathematical animation, timeline editors, compositors, interactive video formats, and Blender AI._
+
+- [**ManimCommunity/manim**](https://github.com/ManimCommunity/manim) 🎬 🎞️ 📦 — A community-maintained Python framework for creating mathematical animations.
+- [**motion-canvas/motion-canvas**](https://github.com/motion-canvas/motion-canvas) 🎬 🎞️ 📦 — Visualize Your Ideas With Code.
+- [**pixel-point/aval**](https://github.com/pixel-point/aval) 🎬 📦 — A new open-source format for interactive video on the web, with a built-in state machine, frame-accurate transitions, and packed-alpha transparency.
+- [**rive-app/rive-wasm**](https://github.com/rive-app/rive-wasm) 🎬 🎞️ 📦 — Web runtime (JS/WASM) for Rive, the agent-native 2D and 3D engine for games, apps, and interactive UI.
 - [**scenario-labs/blender-plugin**](https://github.com/scenario-labs/blender-plugin) 🎬 🔌 🏠 📦 — Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.
 - [**storytold/effectcraft**](https://github.com/storytold/effectcraft) 🎬 🎞️ 🏠 📦 — EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust.
 - [**theatre-js/theatre**](https://github.com/theatre-js/theatre) 🎬 🎞️ 📦 — Motion design editor for the web.
@@ -148,7 +159,7 @@ _Code-first video frameworks, HTML/React-to-MP4 engines, motion editors, and FFm
 <a id="video-motion-skills"></a>
 ### 🧩 Video & Motion Agent Skills
 
-_Installable AI coding agent skills for Remotion, GSAP, FFmpeg, Manim, and animated promos._
+_Installable agent skills for Remotion, GSAP, FFmpeg, Lottie motion choreography, and animated promos._
 
 - [**greensock/gsap-skills**](https://github.com/greensock/gsap-skills) 🎞️ 🧩 📦 — Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.
 - [**iart-ai/motion-skills**](https://github.com/iart-ai/motion-skills) 🎞️ 🧩 📦 — 50 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 14 installable packs. By iart.ai, the AI motion agent.
@@ -163,44 +174,60 @@ _Installable AI coding agent skills for Remotion, GSAP, FFmpeg, Manim, and anima
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-<a id="ai-video-image"></a>
-### 🎨 AI Video & Image Generation
+<a id="ai-video-studios"></a>
+### 🎥 AI Video & Avatar Studios
 
-_Open-source and hosted AI video, avatar studio, and image generation platforms._
+_Open-source and cloud AI video generators, presenter studios, and code-made film showcases._
 
 - [**D-ID**](https://www.d-id.com/) 🎬 — AI talking avatar and video generation API and studio.
 - [**deepbeepmeep/Wan2GP**](https://github.com/deepbeepmeep/Wan2GP) 🎨 🏠 📦 — A fast AI Video Generator for the GPU Poor. Supports Wan 2.1/2.2, LTX-2, Qwen Image, Hunyuan Video, LTX Video and Flux.
-- [**DreamStudio**](https://dreamstudio.stability.ai/creations) 🎨 — Official Stability AI web studio for Stable Diffusion image generation.
 - [**FlexClip**](https://www.flexclip.com/create/app-promo-video.html) 🎬 — Online video maker with templates for app promos and product demos.
 - [**Flova AI**](https://www.flova.ai/en/) 🎬 🎞️ — AI animation and video generation platform for creators and filmmakers.
 - [**HeyGen Video Agent**](https://app.heygen.com/video-agent) 🎬 — AI avatar and video generation platform for scripts and product demos.
-- [**Lexica**](https://lexica.art/) 🎨 — Stable Diffusion image search engine and prompt inspiration gallery.
-- [**Mage.space**](https://www.mage.space/explore) 🎨 — Community platform for generating and exploring AI images and videos.
-- [**Perchance AI Image Generator**](https://perchance.org/ai-text-to-image-generator) 🎨 — Free, unlimited browser text-to-image generator with no sign-up.
-- [**Scribble Diffusion**](https://scribblediffusion.com/) 🎨 — Turn rough sketches into refined AI-generated images using ControlNet.
 - [**Synthesia**](https://www.synthesia.io/pricing) 🎬 — Enterprise AI video creation platform with realistic virtual presenters.
 - [**VEED AI Avatars**](https://www.veed.io/ai/avatars) 🎬 — Create branded AI avatar presenter videos in the browser.
 - [**yihui-dev/awesome-opus5-5-videos**](https://github.com/yihui-dev/awesome-opus5-5-videos) 🎬 📦 — A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-<a id="voice-audio-avatars"></a>
-### 🗣️ Voice, Audio & Real-Time Avatars
+<a id="ai-image-gen"></a>
+### 🎨 AI Image Generation
 
-_TTS, offline speech-to-text, audio generation, and interactive real-time AI avatars._
+_Diffusion web studios, ControlNet sketch tools, and prompt galleries for image creation._
+
+- [**DreamStudio**](https://dreamstudio.stability.ai/creations) 🎨 — Official Stability AI web studio for Stable Diffusion image generation.
+- [**Lexica**](https://lexica.art/) 🎨 — Stable Diffusion image search engine and prompt inspiration gallery.
+- [**Mage.space**](https://www.mage.space/explore) 🎨 — Community platform for generating and exploring AI images and videos.
+- [**Perchance AI Image Generator**](https://perchance.org/ai-text-to-image-generator) 🎨 — Free, unlimited browser text-to-image generator with no sign-up.
+- [**Scribble Diffusion**](https://scribblediffusion.com/) 🎨 — Turn rough sketches into refined AI-generated images using ControlNet.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<a id="speech-audio-synthesis"></a>
+### 🗣️ Speech Synthesis (TTS), STT & Audio
+
+_Open-source TTS, offline voice dictation, Whisper transcription, music generation, and voice agents._
 
 - [**cjpais/Handy**](https://github.com/cjpais/Handy) 🗣️ 🏠 📦 — A free, open source, and extensible speech-to-text application that works completely offline.
-- [**DominikScholz/open-bot-avatar**](https://github.com/DominikScholz/open-bot-avatar) 🧑 📦 — A JSON spec and renderer for interactive agent avatars.
-- [**Duix**](https://www.duix.com/) 🧑 — Conversational AI platform with real-time synchronized face and voice.
 - [**facebookresearch/audiocraft**](https://github.com/facebookresearch/audiocraft) 🗣️ 📦 — Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.
 - [**fishaudio/fish-speech**](https://github.com/fishaudio/fish-speech) 🗣️ 📦 — SOTA Open Source TTS.
 - [**librosa/librosa**](https://github.com/librosa/librosa) 🗣️ 📦 — Python library for audio and music analysis.
-- [**LiveAvatar**](https://www.liveavatar.com/) 🧑 — Lifelike real-time streaming avatar API for conversational AI agents.
 - [**m-bain/whisperX**](https://github.com/m-bain/whisperX) 🗣️ 📦 — WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization).
-- [**Tavus**](https://www.tavus.io/) 🧑 — Conversational real-time AI video and digital human replica platform.
 - [**tornikegomareli/Talkify**](https://github.com/tornikegomareli/Talkify) 🗣️ 🏠 📦 — Lightning-fast, free, local first voice dictation for macOS with on-device transcription.
-- [**ZEGOCLOUD Video Call SDK**](https://www.zegocloud.com/product/video-call) 🧑 — Real-time audio/video calling SDK and API for web, mobile, and AI agents.
 - [**ZenVoice AI**](https://voice.zenxai.io/) 🗣️ — Autonomous AI voice agents for customer calls and business workflows.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<a id="realtime-ai-avatars"></a>
+### 🧑 Real-Time Conversational Avatars & SDKs
+
+_Streaming digital human APIs, bot avatar specs, and real-time audio/video calling SDKs._
+
+- [**DominikScholz/open-bot-avatar**](https://github.com/DominikScholz/open-bot-avatar) 🧑 📦 — A JSON spec and renderer for interactive agent avatars.
+- [**Duix**](https://www.duix.com/) 🧑 — Conversational AI platform with real-time synchronized face and voice.
+- [**LiveAvatar**](https://www.liveavatar.com/) 🧑 — Lifelike real-time streaming avatar API for conversational AI agents.
+- [**Tavus**](https://www.tavus.io/) 🧑 — Conversational real-time AI video and digital human replica platform.
+- [**ZEGOCLOUD Video Call SDK**](https://www.zegocloud.com/product/video-call) 🧑 — Real-time audio/video calling SDK and API for web, mobile, and AI agents.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
