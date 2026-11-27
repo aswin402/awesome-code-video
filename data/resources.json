@@ -1,0 +1,609 @@
+{
+  "title": "Awesome Code Video",
+  "repo_name": "awesome-code-video",
+  "github_user": "aswin402",
+  "tagline": "A curated list of programmatic video frameworks, AI motion/video coding skills, generative video & image studios, speech synthesis, and real-time AI avatars.",
+  "about": "**Awesome Code Video** curates the emerging intersection of **code-driven filmmaking, AI coding agent video skills, programmatic motion graphics, generative video/audio models, and real-time conversational avatars**.\n\nEntries are maintained as clean JSON in [`data/resources.json`](data/resources.json) and compiled into this `README.md` with `scripts/generate_readme.py`.",
+  "legend": [
+    {
+      "key": "video",
+      "emoji": "🎬",
+      "label": "Video engine / generator"
+    },
+    {
+      "key": "motion",
+      "emoji": "🎞️",
+      "label": "Motion graphics & animation"
+    },
+    {
+      "key": "voice",
+      "emoji": "🗣️",
+      "label": "Speech / TTS / STT / Audio"
+    },
+    {
+      "key": "avatar",
+      "emoji": "🧑",
+      "label": "Real-time AI avatar"
+    },
+    {
+      "key": "image",
+      "emoji": "🎨",
+      "label": "AI image generation"
+    },
+    {
+      "key": "skill",
+      "emoji": "🧩",
+      "label": "AI coding agent skill"
+    },
+    {
+      "key": "mcp",
+      "emoji": "🔌",
+      "label": "MCP server support"
+    },
+    {
+      "key": "local",
+      "emoji": "🏠",
+      "label": "Local / offline / self-hosted"
+    },
+    {
+      "key": "oss",
+      "emoji": "📦",
+      "label": "Open source repository"
+    }
+  ],
+  "categories": [
+    {
+      "id": "programmatic-video",
+      "title": "Programmatic Video & Motion Engines",
+      "emoji": "🎬",
+      "description": "Code-first video frameworks, HTML/React-to-MP4 engines, motion editors, and FFmpeg."
+    },
+    {
+      "id": "video-motion-skills",
+      "title": "Video & Motion Agent Skills",
+      "emoji": "🧩",
+      "description": "Installable AI coding agent skills for Remotion, GSAP, FFmpeg, Manim, and animated promos."
+    },
+    {
+      "id": "ai-video-image",
+      "title": "AI Video & Image Generation",
+      "emoji": "🎨",
+      "description": "Open-source and hosted AI video, avatar studio, and image generation platforms."
+    },
+    {
+      "id": "voice-audio-avatars",
+      "title": "Voice, Audio & Real-Time Avatars",
+      "emoji": "🗣️",
+      "description": "TTS, offline speech-to-text, audio generation, and interactive real-time AI avatars."
+    }
+  ],
+  "built_with": [
+    [
+      "JSON",
+      "https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white",
+      "https://www.json.org/"
+    ],
+    [
+      "Python",
+      "https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white",
+      "https://www.python.org/"
+    ],
+    [
+      "GitHub Actions",
+      "https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white",
+      "https://github.com/features/actions"
+    ]
+  ],
+  "sister_repos": [
+    [
+      "awesome-ui",
+      "Modern React, Tailwind, shadcn/ui, AI-native UI, animation, 3D, Flutter, and design resources."
+    ],
+    [
+      "awesome-agent-stack",
+      "AI coding agents, MCP servers, skills, memory, code graphs, and local LLM infra."
+    ]
+  ],
+  "items": [
+    {
+      "name": "calesthio/OpenMontage",
+      "url": "https://github.com/calesthio/OpenMontage",
+      "description": "World's first open-source, agentic video production system. 12 pipelines, 52 tools, 500+ agent skills. Turn your AI coding assistant into a full video production studio.",
+      "category": "programmatic-video",
+      "tags": [
+        "oss",
+        "video"
+      ]
+    },
+    {
+      "name": "FFmpeg/FFmpeg",
+      "url": "https://github.com/FFmpeg/FFmpeg",
+      "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git.",
+      "category": "programmatic-video",
+      "tags": [
+        "oss",
+        "video",
+        "local"
+      ]
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "AI video you can actually edit. HyperFrames is a free, open-source AI video editor. Describe any video and get a real project you can change down to the frame.",
+      "category": "programmatic-video",
+      "tags": [
+        "oss",
+        "video"
+      ]
+    },
+    {
+      "name": "ManimCommunity/manim",
+      "url": "https://github.com/ManimCommunity/manim",
+      "description": "A community-maintained Python framework for creating mathematical animations.",
+      "category": "programmatic-video",
+      "tags": [
+        "oss",
+        "video",
+        "motion"
+      ]
+    },
+    {
+      "name": "motion-canvas/motion-canvas",
+      "url": "https://github.com/motion-canvas/motion-canvas",
+      "description": "Visualize Your Ideas With Code.",
+      "category": "programmatic-video",
+      "tags": [
+        "oss",
+        "video",
+        "motion"
+      ]
+    },
+    {
+      "name": "nexu-io/html-video",
+      "url": "https://github.com/nexu-io/html-video",
+      "description": "Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. An official project by the Open Design team.",
+      "category": "programmatic-video",
+      "tags": [
+        "oss",
+        "video",
+        "local"
+      ]
+    },
+    {
+      "name": "pixel-point/aval",
+      "url": "https://github.com/pixel-point/aval",
+      "description": "A new open-source format for interactive video on the web, with a built-in state machine, frame-accurate transitions, and packed-alpha transparency.",
+      "category": "programmatic-video",
+      "tags": [
+        "oss",
+        "video"
+      ]
+    },
+    {
+      "name": "Remocn/remocn",
+      "url": "https://github.com/Remocn/remocn",
+      "description": "Production-ready animations, transitions, backgrounds, and scenes for Remotion.",
+      "category": "programmatic-video",
+      "tags": [
+        "oss",
+        "video",
+        "motion"
+      ]
+    },
+    {
+      "name": "remotion-dev/remotion",
+      "url": "https://github.com/remotion-dev/remotion",
+      "description": "Make videos programmatically with React.",
+      "category": "programmatic-video",
+      "tags": [
+        "oss",
+        "video",
+        "motion"
+      ]
+    },
+    {
+      "name": "rive-app/rive-wasm",
+      "url": "https://github.com/rive-app/rive-wasm",
+      "description": "Web runtime (JS/WASM) for Rive, the agent-native 2D and 3D engine for games, apps, and interactive UI.",
+      "category": "programmatic-video",
+      "tags": [
+        "oss",
+        "video",
+        "motion"
+      ]
+    },
+    {
+      "name": "sarpstar/cinecode",
+      "url": "https://github.com/sarpstar/cinecode",
+      "description": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
+      "category": "programmatic-video",
+      "tags": [
+        "oss",
+        "video"
+      ]
+    },
+    {
+      "name": "scenario-labs/blender-plugin",
+      "url": "https://github.com/scenario-labs/blender-plugin",
+      "description": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.",
+      "category": "programmatic-video",
+      "tags": [
+        "oss",
+        "video",
+        "mcp",
+        "local"
+      ]
+    },
+    {
+      "name": "storytold/effectcraft",
+      "url": "https://github.com/storytold/effectcraft",
+      "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust.",
+      "category": "programmatic-video",
+      "tags": [
+        "oss",
+        "video",
+        "motion",
+        "local"
+      ]
+    },
+    {
+      "name": "theatre-js/theatre",
+      "url": "https://github.com/theatre-js/theatre",
+      "description": "Motion design editor for the web.",
+      "category": "programmatic-video",
+      "tags": [
+        "oss",
+        "video",
+        "motion"
+      ]
+    },
+    {
+      "name": "greensock/gsap-skills",
+      "url": "https://github.com/greensock/gsap-skills",
+      "description": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
+      "category": "video-motion-skills",
+      "tags": [
+        "oss",
+        "skill",
+        "motion"
+      ]
+    },
+    {
+      "name": "iart-ai/motion-skills",
+      "url": "https://github.com/iart-ai/motion-skills",
+      "description": "50 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 14 installable packs. By iart.ai, the AI motion agent.",
+      "category": "video-motion-skills",
+      "tags": [
+        "oss",
+        "skill",
+        "motion"
+      ]
+    },
+    {
+      "name": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "category": "video-motion-skills",
+      "tags": [
+        "oss",
+        "skill",
+        "mcp",
+        "local"
+      ]
+    },
+    {
+      "name": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的.",
+      "category": "video-motion-skills",
+      "tags": [
+        "oss",
+        "skill"
+      ]
+    },
+    {
+      "name": "LottieFiles/motion-design-skill",
+      "url": "https://github.com/LottieFiles/motion-design-skill",
+      "description": "Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI.",
+      "category": "video-motion-skills",
+      "tags": [
+        "oss",
+        "skill",
+        "motion"
+      ]
+    },
+    {
+      "name": "mileson/chaojifeng-video-content-creator",
+      "url": "https://github.com/mileson/chaojifeng-video-content-creator",
+      "description": "Agent Skill for Chinese-language video production: script, storyboard, spoken-audio cleanup, 148 HTML/GSAP effects, subtitles and publish package. 中文视频内容创作 Skill。.",
+      "category": "video-motion-skills",
+      "tags": [
+        "oss",
+        "skill",
+        "motion"
+      ]
+    },
+    {
+      "name": "mromidev/claude-animated-shorts",
+      "url": "https://github.com/mromidev/claude-animated-shorts",
+      "description": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion.",
+      "category": "video-motion-skills",
+      "tags": [
+        "oss",
+        "skill",
+        "motion"
+      ]
+    },
+    {
+      "name": "Remotion Best Practices (MCPServers)",
+      "url": "https://mcpservers.org/agent-skills/remotion/remotion-best-practices",
+      "description": "Agent skill teaching coding agents idiomatic Remotion video patterns.",
+      "category": "video-motion-skills",
+      "tags": [
+        "skill",
+        "mcp",
+        "motion"
+      ]
+    },
+    {
+      "name": "remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills",
+      "description": "Agent Skills.",
+      "category": "video-motion-skills",
+      "tags": [
+        "oss",
+        "skill",
+        "motion"
+      ]
+    },
+    {
+      "name": "Vincentwei1021/video-shotcraft",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+      "category": "video-motion-skills",
+      "tags": [
+        "oss",
+        "skill",
+        "motion"
+      ]
+    },
+    {
+      "name": "D-ID",
+      "url": "https://www.d-id.com/",
+      "description": "AI talking avatar and video generation API and studio.",
+      "category": "ai-video-image",
+      "tags": [
+        "video"
+      ]
+    },
+    {
+      "name": "deepbeepmeep/Wan2GP",
+      "url": "https://github.com/deepbeepmeep/Wan2GP",
+      "description": "A fast AI Video Generator for the GPU Poor. Supports Wan 2.1/2.2, LTX-2, Qwen Image, Hunyuan Video, LTX Video and Flux.",
+      "category": "ai-video-image",
+      "tags": [
+        "oss",
+        "image",
+        "local"
+      ]
+    },
+    {
+      "name": "DreamStudio",
+      "url": "https://dreamstudio.stability.ai/creations",
+      "description": "Official Stability AI web studio for Stable Diffusion image generation.",
+      "category": "ai-video-image",
+      "tags": [
+        "image"
+      ]
+    },
+    {
+      "name": "FlexClip",
+      "url": "https://www.flexclip.com/create/app-promo-video.html",
+      "description": "Online video maker with templates for app promos and product demos.",
+      "category": "ai-video-image",
+      "tags": [
+        "video"
+      ]
+    },
+    {
+      "name": "Flova AI",
+      "url": "https://www.flova.ai/en/",
+      "description": "AI animation and video generation platform for creators and filmmakers.",
+      "category": "ai-video-image",
+      "tags": [
+        "video",
+        "motion"
+      ]
+    },
+    {
+      "name": "HeyGen Video Agent",
+      "url": "https://app.heygen.com/video-agent",
+      "description": "AI avatar and video generation platform for scripts and product demos.",
+      "category": "ai-video-image",
+      "tags": [
+        "video"
+      ]
+    },
+    {
+      "name": "Lexica",
+      "url": "https://lexica.art/",
+      "description": "Stable Diffusion image search engine and prompt inspiration gallery.",
+      "category": "ai-video-image",
+      "tags": [
+        "image"
+      ]
+    },
+    {
+      "name": "Mage.space",
+      "url": "https://www.mage.space/explore",
+      "description": "Community platform for generating and exploring AI images and videos.",
+      "category": "ai-video-image",
+      "tags": [
+        "image"
+      ]
+    },
+    {
+      "name": "Perchance AI Image Generator",
+      "url": "https://perchance.org/ai-text-to-image-generator",
+      "description": "Free, unlimited browser text-to-image generator with no sign-up.",
+      "category": "ai-video-image",
+      "tags": [
+        "image"
+      ]
+    },
+    {
+      "name": "Scribble Diffusion",
+      "url": "https://scribblediffusion.com/",
+      "description": "Turn rough sketches into refined AI-generated images using ControlNet.",
+      "category": "ai-video-image",
+      "tags": [
+        "image"
+      ]
+    },
+    {
+      "name": "Synthesia",
+      "url": "https://www.synthesia.io/pricing",
+      "description": "Enterprise AI video creation platform with realistic virtual presenters.",
+      "category": "ai-video-image",
+      "tags": [
+        "video"
+      ]
+    },
+    {
+      "name": "VEED AI Avatars",
+      "url": "https://www.veed.io/ai/avatars",
+      "description": "Create branded AI avatar presenter videos in the browser.",
+      "category": "ai-video-image",
+      "tags": [
+        "video"
+      ]
+    },
+    {
+      "name": "yihui-dev/awesome-opus5-5-videos",
+      "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+      "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
+      "category": "ai-video-image",
+      "tags": [
+        "oss",
+        "video"
+      ]
+    },
+    {
+      "name": "cjpais/Handy",
+      "url": "https://github.com/cjpais/Handy",
+      "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
+      "category": "voice-audio-avatars",
+      "tags": [
+        "oss",
+        "voice",
+        "local"
+      ]
+    },
+    {
+      "name": "DominikScholz/open-bot-avatar",
+      "url": "https://github.com/DominikScholz/open-bot-avatar",
+      "description": "A JSON spec and renderer for interactive agent avatars.",
+      "category": "voice-audio-avatars",
+      "tags": [
+        "oss",
+        "avatar"
+      ]
+    },
+    {
+      "name": "Duix",
+      "url": "https://www.duix.com/",
+      "description": "Conversational AI platform with real-time synchronized face and voice.",
+      "category": "voice-audio-avatars",
+      "tags": [
+        "avatar"
+      ]
+    },
+    {
+      "name": "facebookresearch/audiocraft",
+      "url": "https://github.com/facebookresearch/audiocraft",
+      "description": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.",
+      "category": "voice-audio-avatars",
+      "tags": [
+        "oss",
+        "voice"
+      ]
+    },
+    {
+      "name": "fishaudio/fish-speech",
+      "url": "https://github.com/fishaudio/fish-speech",
+      "description": "SOTA Open Source TTS.",
+      "category": "voice-audio-avatars",
+      "tags": [
+        "oss",
+        "voice"
+      ]
+    },
+    {
+      "name": "librosa/librosa",
+      "url": "https://github.com/librosa/librosa",
+      "description": "Python library for audio and music analysis.",
+      "category": "voice-audio-avatars",
+      "tags": [
+        "oss",
+        "voice"
+      ]
+    },
+    {
+      "name": "LiveAvatar",
+      "url": "https://www.liveavatar.com/",
+      "description": "Lifelike real-time streaming avatar API for conversational AI agents.",
+      "category": "voice-audio-avatars",
+      "tags": [
+        "avatar"
+      ]
+    },
+    {
+      "name": "m-bain/whisperX",
+      "url": "https://github.com/m-bain/whisperX",
+      "description": "WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization).",
+      "category": "voice-audio-avatars",
+      "tags": [
+        "oss",
+        "voice"
+      ]
+    },
+    {
+      "name": "Tavus",
+      "url": "https://www.tavus.io/",
+      "description": "Conversational real-time AI video and digital human replica platform.",
+      "category": "voice-audio-avatars",
+      "tags": [
+        "avatar"
+      ]
+    },
+    {
+      "name": "tornikegomareli/Talkify",
+      "url": "https://github.com/tornikegomareli/Talkify",
+      "description": "Lightning-fast, free, local first voice dictation for macOS with on-device transcription.",
+      "category": "voice-audio-avatars",
+      "tags": [
+        "oss",
+        "voice",
+        "local"
+      ]
+    },
+    {
+      "name": "ZEGOCLOUD Video Call SDK",
+      "url": "https://www.zegocloud.com/product/video-call",
+      "description": "Real-time audio/video calling SDK and API for web, mobile, and AI agents.",
+      "category": "voice-audio-avatars",
+      "tags": [
+        "avatar"
+      ]
+    },
+    {
+      "name": "ZenVoice AI",
+      "url": "https://voice.zenxai.io/",
+      "description": "Autonomous AI voice agents for customer calls and business workflows.",
+      "category": "voice-audio-avatars",
+      "tags": [
+        "voice"
+      ]
+    }
+  ]
+}
