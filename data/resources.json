@@ -635,6 +635,17 @@
       "tags": [
         "avatar"
       ]
+    },
+    {
+      "name": "Maestro MCP",
+      "url": "https://github.com/AceDataCloud/MaestroMCP",
+      "description": "Open-source video MCP service integration for producing narrated drafts from a brief and revising earlier results by task ID through the metered Ace Data Cloud API.",
+      "category": "ai-video-studios",
+      "tags": [
+        "video",
+        "mcp",
+        "oss"
+      ]
     }
   ]
 }

@@ -48,7 +48,7 @@ This document specifies the structure and validation rules enforced on [`data/re
 | `programmatic-video` | 🎬 | Programmatic Video Frameworks | 8 |
 | `motion-math-engines` | 🎞️ | Motion Graphics, Math & 3D Video Engines | 7 |
 | `video-motion-skills` | 🧩 | Video & Motion Agent Skills | 10 |
-| `ai-video-studios` | 🎥 | AI Video & Avatar Studios | 8 |
+| `ai-video-studios` | 🎥 | AI Video & Avatar Studios | 9 |
 | `ai-image-gen` | 🎨 | AI Image Generation | 5 |
 | `speech-audio-synthesis` | 🗣️ | Speech Synthesis (TTS), STT & Audio | 7 |
 | `realtime-ai-avatars` | 🧑 | Real-Time Conversational Avatars & SDKs | 5 |
