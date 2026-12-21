@@ -1,6 +1,6 @@
 # Awesome Code Video — Architecture & Operations
 
-This guide explains how **Awesome Code Video** (`50` curated resources across `7` categories) is structured, generated, validated in CI, and consumed programmatically.
+This guide explains how **Awesome Code Video** (`51` curated resources across `7` categories) is structured, generated, validated in CI, and consumed programmatically.
 
 ## Design Principles
 

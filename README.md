@@ -21,7 +21,7 @@
   <p align="center">
     A curated list of programmatic video frameworks, AI motion/video coding skills, generative video & image studios, speech synthesis, and real-time AI avatars.
     <br />
-    <strong>50 curated resources across 7 categories</strong>
+    <strong>51 curated resources across 7 categories</strong>
     <br />
     <a href="https://github.com/aswin402/awesome-code-video/blob/main/docs/ARCHITECTURE.md"><strong>Explore the docs »</strong></a>
     <br />
@@ -53,7 +53,7 @@
         <li><a href="#programmatic-video">🎬 Programmatic Video Frameworks (8)</a></li>
         <li><a href="#motion-math-engines">🎞️ Motion Graphics, Math & 3D Video Engines (7)</a></li>
         <li><a href="#video-motion-skills">🧩 Video & Motion Agent Skills (10)</a></li>
-        <li><a href="#ai-video-studios">🎥 AI Video & Avatar Studios (8)</a></li>
+        <li><a href="#ai-video-studios">🎥 AI Video & Avatar Studios (9)</a></li>
         <li><a href="#ai-image-gen">🎨 AI Image Generation (5)</a></li>
         <li><a href="#speech-audio-synthesis">🗣️ Speech Synthesis (TTS), STT & Audio (7)</a></li>
         <li><a href="#realtime-ai-avatars">🧑 Real-Time Conversational Avatars & SDKs (5)</a></li>
@@ -184,6 +184,7 @@ _Open-source and cloud AI video generators, presenter studios, and code-made fil
 - [**FlexClip**](https://www.flexclip.com/create/app-promo-video.html) 🎬 — Online video maker with templates for app promos and product demos.
 - [**Flova AI**](https://www.flova.ai/en/) 🎬 🎞️ — AI animation and video generation platform for creators and filmmakers.
 - [**HeyGen Video Agent**](https://app.heygen.com/video-agent) 🎬 — AI avatar and video generation platform for scripts and product demos.
+- [**Maestro MCP**](https://github.com/AceDataCloud/MaestroMCP) 🎬 🔌 📦 — Open-source video MCP service integration for producing narrated drafts from a brief and revising earlier results by task ID through the metered Ace Data Cloud API.
 - [**Synthesia**](https://www.synthesia.io/pricing) 🎬 — Enterprise AI video creation platform with realistic virtual presenters.
 - [**VEED AI Avatars**](https://www.veed.io/ai/avatars) 🎬 — Create branded AI avatar presenter videos in the browser.
 - [**yihui-dev/awesome-opus5-5-videos**](https://github.com/yihui-dev/awesome-opus5-5-videos) 🎬 📦 — A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.
